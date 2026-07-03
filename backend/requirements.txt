@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.36
+garminconnect==0.2.22
+anthropic==0.40.0
+python-multipart==0.0.12
+python-dotenv==1.0.1
+pydantic==2.9.2
+pydantic-settings==2.6.1
+aiofiles==24.1.0
+passlib[bcrypt]
+python-jose[cryptography]
